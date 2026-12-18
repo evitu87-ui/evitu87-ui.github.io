@@ -3,3 +3,5 @@ Allow: /
 
 Sitemap: https://evitu87-ui.github.io/sitemap.xml
 Sitemap: https://evitu87-ui.github.io/dubai-real-estate-data/sitemap.xml
+Sitemap: https://evitu87-ui.github.io/oman-real-estate-data/sitemap.xml
+Sitemap: https://evitu87-ui.github.io/aida-oman-property-data/sitemap.xml
